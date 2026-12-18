@@ -1,0 +1,6 @@
+{
+  "name": "SAMA TECH",
+  "description": "Smart Gadgets. Smart Choices. Premium smartphones, wireless audio, wearables, and curated tech accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
